@@ -1,38 +1,79 @@
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* App container */
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  background: linear-gradient(135deg, #1d2671, #6c0425);
+  color: rgb(186, 157, 157);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+.App > div:first-child {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  /* color:white */
+}
+
+/* Counter section */
+.middleSection {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background-color: rgba(156, 239, 188, 0.15);
+  padding: 25px 40px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+/* Counter number */
+.middleSection div {
+  font-size: 32px;
+  font-weight: bold;
+  min-width: 49px;
+  text-align: center;
+  border: solid black;
+}
+
+/* Buttons */
+button {
+  font-size: 20px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: white;
+  /* color: #1d2671; */
+  font-weight: bold;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+/* Button hover */
+button:hover {
+  transform: scale(1.5);
+  
+}
+
+/* Reset button */
+button:last-child {
+  background-color: #ff4d4d;
+  color: white;
+}
+button {
+  background-color: #87dda5;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+
